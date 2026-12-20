@@ -1,6 +1,6 @@
 # k-workflow-filters
 
-K0954 · 路径分支过滤 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0954 · 路径分支过滤 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 工作流分支与路径触发过滤器，评估分支白名单、排除规则与路径前缀过滤，精确决策是否触发流水线。
 
@@ -11,7 +11,7 @@ K0954 · 路径分支过滤 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import workflow_filters;`：
 
 ```sh
-k add kense-labs/k-workflow-filters --version "^0.1.0"
+k add kense-labs/k-workflow-filters --version "^0.1.1"
 k lock
 k audit
 ```
