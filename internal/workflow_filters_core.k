@@ -1,4 +1,4 @@
-namespace core;
+namespace workflow_filters_core;
 
 import std;
 

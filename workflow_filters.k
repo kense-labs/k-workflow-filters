@@ -1,7 +1,7 @@
 namespace workflow_filters;
 
 import std;
-import .internal.core;
+import .internal.workflow_filters_core;
 
 struct FilterOut {
     ok:        bool = false,
@@ -19,9 +19,9 @@ fn match_trigger(branch: const u8[:], inc_branch: const u8[:], exc_branch: const
     if branch.len == 0 || inc_branch.len == 0 || changed_path.len == 0 || inc_path.len == 0 {
         return FilterOut { ok: false, rc: 1, triggered: false };
     }
-    let br_ok = core::glob_match(branch, inc_branch);
-    let excluded = exc_branch.len > 0 && core::glob_match(branch, exc_branch);
-    let path_ok = core::glob_match(changed_path, inc_path);
+    let br_ok = workflow_filters_core::glob_match(branch, inc_branch);
+    let excluded = exc_branch.len > 0 && workflow_filters_core::glob_match(branch, exc_branch);
+    let path_ok = workflow_filters_core::glob_match(changed_path, inc_path);
     let triggered = br_ok && !excluded && path_ok;
     return FilterOut { ok: true, rc: 0, triggered: triggered };
 }
