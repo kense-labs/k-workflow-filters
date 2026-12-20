@@ -1,0 +1,8 @@
+{
+  "scope": "工作流分支与路径触发过滤器，评估分支白名单、排除规则与路径前缀过滤，精确决策是否触发流水线。",
+  "domain": "分支匹配、排除命中与路径前缀匹配组合共 32 组触发过滤判定。",
+  "mutant": [
+    "    let triggered = br_ok && !excluded && path_ok;",
+    "    let triggered = br_ok && path_ok;"
+  ]
+}
