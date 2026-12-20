@@ -11,5 +11,6 @@ fn main() {
     let bad = workflow_filters::match_trigger("", "main", "", "a.k", "*");
     assert(!bad.ok && bad.rc == 1);
     assert(workflow_filters::filters_diagnostic(bad.rc) == "empty_branch_or_pattern");
+    assert(workflow_filters::filters_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
